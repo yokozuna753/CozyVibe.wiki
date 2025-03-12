@@ -16,10 +16,10 @@ Feature list:
 
 
 3. Spot Reviews
-  - user can create a review on the detail page - C
-  - users can read other reviews - R
-  - user can edit their review - U
-  - user can delete their review - D
+   - user can create a review on the detail page - C
+   - users can read other reviews - R
+   - user can edit their review - U
+   - user can delete their review - D
 
 
 

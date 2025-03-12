@@ -7,27 +7,19 @@ Feature list:
     - user views the listed spots from the home page - R
     - user can visit a property's detail page by clicking it - R
 
-2. Watch list
-   - user can add anime to their watchlist - C
-   - user can view their watchlist - R
-   - user can view their friends watchlist - R
-   - user can add more anime to their watchlist (from posts of friends or the anime's main page) - U
-   - user can delete anime from their list - D
+2. Manage Spots
+   - user can create a new spot - C
+   - user can view their created spots - R
+   - user can update existing information on their spot - U
+   - user can delete a spot they own - D
 
 
 
-3. Anime Comments
-  > - user can create a comment on the anime post - C
-  > - users can read other comments - R
-  > - user can edit their comment - U
-  > - user can delete their comment - D
+3. Spot Reviews
+  > - user can create a review on the detail page - C
+  > - users can read other reviews - R
+  > - user can edit their review - U
+  > - user can delete their review - D
 
-4. Search 
-  > - user can create a search for an anime (typing in the search bar) - C
- >  - user can read the anime's that come up - R
 
-5. Follow list
-   - user can follow another user - C
-   - user can view their followers/following list - R
-   - user can unfollow another user - D
 

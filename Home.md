@@ -1,3 +1,3 @@
 Welcome to the CozyVibe wiki!
 
-# [Feature List](https://google.com)
+# [Feature List](https://github.com/yokozuna753/CozyVibe/wiki/Feature-List)

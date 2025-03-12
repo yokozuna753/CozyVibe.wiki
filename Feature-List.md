@@ -1,7 +1,7 @@
-Welcome to the CozyVibe wiki!
+
 # CozyVibe is an Airbnb clone but with a cozy theme to it. Come vibe with us!
 
-Feature list:
+## Feature list:
 
 1.  Home Page
     - user views the listed spots from the home page - R

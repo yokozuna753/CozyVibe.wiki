@@ -1,5 +1,5 @@
-Welcome to the Anigram wiki!
-# Anigram is a website to view your friends lists of anime, create your own, have discussions on posts, and more! 
+Welcome to the CozyVibe wiki!
+# CozyVibe is an Airbnb clone but with a cozy theme to it. Come vibe with us!
 
 Feature list:
 

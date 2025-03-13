@@ -50,6 +50,10 @@
         * I can see key spot details
         * I can view the spot's picture
 
+### Managing Spots
+## Remove a Spot
+* As a logged in user, removing a spot by clicking on the "Manage Spots" link in the nav bar and the "delete" button on "/spots/current" will update my user profile with that spot removed
+
 ## Creating a Spot
 * As a logged in user, I can click on the "Create a New Spot" link from the nav bar, or button (if I don't have any spots) after clicking the "Manage Spots" link on the nav bar
 * After clicking on the "Create a New Spot" link/button, I will get redirected to "/spots/new" with a form to populate a spot
@@ -73,7 +77,3 @@
 
 ## User Profile 
 * A newly registered user assumes an (empty) user profile with no spot on their page
-
-### Update User Profile
-* As a logged in user, I can add, update or remove a spot by clicking on the "Manage Spots" link in the nav bar
-* As a logged in user, removing a spot by clicking on the "Manage Spots" link in the nav bar will update my user profile with that spot removed

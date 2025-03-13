@@ -75,5 +75,5 @@
 * A newly registered user assumes an (empty) user profile with no spot on their page
 
 ### Update User Profile
-* As a logged in user, by adding a spot to my profile, I can update or remove that spot by clicking on the "Manage Spots" link in the nav bar
+* As a logged in user, I can add, update or remove a spot by clicking on the "Manage Spots" link in the nav bar
 * As a logged in user, removing a spot by clicking on the "Manage Spots" link in the nav bar will update my user profile with that spot removed

@@ -1,116 +1,75 @@
 # User Stories
 
 ### Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a login page.
-  * When I'm on the `/login` page:
+* As a registered and unauthorized user, I want to be able to log in to the website via a login link in the nav bar.
+  * When I'm on the login modal:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
-      * Once logged in, I want to land on the '/feed' page to see my friends posts
-  * When I enter invalid data on the log-up form:
+      * Once logged in, I want to land on the '/home' page to posted properties.
+  * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
-* As unregistered user, I want to click a "create an account" link that directs me to the '/signup/ page
+* As unregistered user, I want to click a "Sign up" link that directs me to the signup modal
 
 
 ### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a signup form page.
-    * When I'm on the `/signup` page:
-        * I will use a signup form presented on the '/signup' page.
-        * When the page loads, I will see a form:
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a signup form modal.
+    * When I'm on the signup modal:
+        * I will use a signup form presented on the signup modal.
+        * When the modal loads, I will see a form:
             * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
             * I would like the website to log me in upon successful completion of the sign-up form.
             * So that I can seamlessly access the site's functionality
-            * Once logged in, i want to land on the "/feed" page
+            * Once logged in, i want to land on the "/home" page
             * I would also like an interactive demo of how the site works
         * When I enter invalid data on the sign-up form:
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
-* As a registered and unauthorized user, I want to click a "log in" link that directs me to the '/login' page
+* As a registered and unauthorized user, I want to click a "log in" link that directs me to the login modal.
 
 
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user, with dummy cash to buy stocks.
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the signup and login modals to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the sign-up or log-in modals:
+    * I can click on a Demo User button to log me in and allow me access as a normal user, with a dummy property already listed.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
 ### Log Out
 * As a logged in user, I want to click an easy to find logout button via the navigation bar
   * While on any page of the site:
-    * I can log out of my account and be redirected to the '/login' form page.
+    * I can log out of my account and be redirected to the '/home'.
       * So that I can easily log out to keep my information secure.
 
-
-## Search
-
-### Create Search
-* As a logged in user, I want to be able to search for an anime using the navigation bar
-  * While on any page of the site:
-      * I can search for an anime.
-
-### View Search results
-* As a logged in user, I want to view a list of anime aligned with my search
-  * While in the search bar:
-      * I can view about 5 anime aligned with my search.
+## Spot Details
+### View Spot Details
+* As a logged in user, I can view a dedicated spot details page at '/spots/:spotId"
+    * While on a spots's id page:
+        * I can read a description of the spot
+        * I can see key spot details
+        * I can view the spot's picture
 
 
-## Anime Details
-### View Anime Details
-* As a logged in user, I can view a dedicated anime details page at '/details/:animeId"
-    * While on an anime's id page:
-        * I can read a description of the anime
-        * I can see key anime details
-        * I can view the anime's picture
-        * Upon clicking the picture, i get redirected to the anime's 'My Anime List' page
+### Reviews on spots
 
+### Creating a review on a spot
+* As a logged in user, I can add a review to a spot's detail page
+ * if I am not the owner of the spot and logged in
 
-### Comments on posts
+### Updating a review on a spot
+* As a logged in user, i want to update my reviews on a spot.
 
-### Creating a comment on a post
-* As a logged in user, I can add a comment to my friends post
+### Deleting a review on a spot
+* As a logged in user, I can remove a review on a spot
 
-### Updating a comment on a post
-* As a logged in user, i want to update my comments on a friends post at '/feed/:commentId'
-
-### Deleting a comment on a post
-* As a logged in user, I can remove a comment on a friends post '/feed/:commentId'
-
-### Reading a comment on a post
-* As a logged in user, i can view my comments on a friends post at '/feed/:commentId'
-
-
-## Watchlist
-
-### Creating a watchlist
-* As a logged in user, I can create a watchlist from the users profile page.
-
-### Reading a watchlist
-* As a logged in user, I can view anime on a watchlist from the users profile page or a friends profile page.
-
-### Updating a watchlist
-* As a logged in user, I can add/remove anime on a watchlist from the anime's detail page or a friends post.
-
-### Deleting a watchlist
-* As a logged in user, I can remove a watchlist from the users profile page.
+### Reading a review on a spot
+* As a logged in user, i can view my reviews on a spot
 
 
 ## User Profile 
-* A newly registered user assumes an (empty) user profile with no anime on their page or watchlist
-
-### Follow/Unfollow a user
-* A logged in user can follow/unfollow a user
-
+* A newly registered user assumes an (empty) user profile with no spot on their page
 
 ### Update User Profile
-* As a logged in user, by adding anime to my watchlist, a post for each gets added with comments and likes
-* As a logged in user, removing an anime from my watchlist will update my user profile with that anime removed
-
-### View User Profile
-* As a logged in user, my followers/following/post amount shows
-* As a logged in user, I can update my profile picture
-* As a logged in user, I can view my friends profile/watchlist
-
-### Delete User Profile
-* As a logged in user, my account is deleted once I delete my account via navigation
+* As a logged in user, by adding a spot to my profile, I can update or remove that spot from '/spots/current'
+* As a logged in user, removing a spot by clicking on the "Manage Spots" link will update my user profile with that spot removed

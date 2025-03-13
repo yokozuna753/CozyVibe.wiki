@@ -50,6 +50,10 @@
         * I can see key spot details
         * I can view the spot's picture
 
+## Creating a Spot
+* As a logged in user, I can click on the "Create a New Spot" link from the nav bar, or button (if I don't have any spots) after clicking the "Manage Spots" link on the nav bar
+* After clicking on the "Create a New Spot" link/button, I will get redirected to "/spots/new" with a form to populate a spot
+
 
 ### Reviews on spots
 
